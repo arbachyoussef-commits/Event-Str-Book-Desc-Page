@@ -1,7 +1,6 @@
 <div dir="ltr">
 
-# Event Structures - An Introduction to Concurrency Theory
-### بنى الأحداث - مدخل إلى نظرية التزامن
+#  بنى الأحداث - مدخل إلى نظرية التزامن (Event Structures - An Introduction to Concurrency Theory)
 
 [![DOI](https://zenodo.org)](https://doi.org)
 [![License: CC BY-NC-ND 4.0](https://shields.io)](https://creativecommons.org)
@@ -33,8 +32,7 @@
 </div>
 <div dir="ltr">
 
-# Concurrency Theory & Event Structures (بنى الأحداث ونظرية التزامن)
-
+# About The Book
 This free-PDF book represents a rigorous scientific study in theoretical computer science, addressing **Concurrency Theory** as a fundamental framework for understanding software behavior. It relies on mathematical models developed within **Event Structures** as an analytical tool for evaluating **Concurrent Systems**.
 
 ### Methodology and Objectives
@@ -64,9 +62,7 @@ Finally, all contents of this book are a summary and simplification of rigorous 
 
 <div dir="rtl">
 
-# بنى الأحداث ونظرية التزامن (Concurrency Theory & Event Structures)
-
-**كتاب مجاني بي دي إف (PDF)**
+# عن الكتاب
 
 يمثل هذا الكتاب دراسة علمية ورصينة في العلوم النظرية للحوسبة، متناولاً نظرية تزامن الأحداث (Concurrency Theory) كإطار أساسي لفهم سلوك البرمجيات. ويعتمد الكتاب على النماذج الرياضية المطورة ضمن «بنى الأحداث» (Event Structures) كأداة تحليلية لتقييم النظم المتزامنة (Concurrent Systems).
 
