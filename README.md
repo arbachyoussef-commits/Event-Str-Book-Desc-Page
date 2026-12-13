@@ -2,7 +2,7 @@
 
 #  بنى الأحداث - مدخل إلى نظرية التزامن (Event Structures - An Introduction to Concurrency Theory)
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118553.svg)](10.5281/zenodo.25118553)
 [![License: CC BY-NC-ND 4.0](https://shields.io)](https://creativecommons.org)
 [![ORCID](https://shields.io)](https://orcid.org)
 
@@ -14,7 +14,7 @@
 
 ### How to Cite
 
-> Arbach, Y. (2026). *بنى الأحداث - مدخل إلى نظرية التزامن (Event Structures - An Introduction to Concurrency Theory)* (v1). Zenodo. https://doi.org
+> Arbach, Y. (2026). *بنى الأحداث - مدخل إلى نظرية التزامن (Event Structures - An Introduction to Concurrency Theory)* (v1). Zenodo. https://doi.org/10.5281/zenodo.25118553
 
 ```bibtex
 @book{arbach_2026_25118553,
@@ -25,7 +25,7 @@
   month     = dec,
   version   = {v1},
   doi       = {10.5281/zenodo.25118553},
-  url       = {https://doi.org}
+  url       = {https://zenodo.org/records/25118553}
 }
 ```
 
@@ -60,8 +60,6 @@ Finally, all contents of this book are a summary and simplification of rigorous 
 
 ---
 
-<div dir="rtl">
-
 # عن الكتاب
 
 يمثل هذا الكتاب دراسة علمية ورصينة في العلوم النظرية للحوسبة، متناولاً نظرية تزامن الأحداث (Concurrency Theory) كإطار أساسي لفهم سلوك البرمجيات. ويعتمد الكتاب على النماذج الرياضية المطورة ضمن «بنى الأحداث» (Event Structures) كأداة تحليلية لتقييم النظم المتزامنة (Concurrent Systems).
@@ -88,98 +86,99 @@ Finally, all contents of this book are a summary and simplification of rigorous 
 ختاماً، تُعدّ جميع محتويات هذا الكتاب تلخيصاً وتبسيطاً لأوراق بحثية رصينة نُوقشت ونُشرت في مؤتمرات علمية محكّمة، أو لأطروحات دكتوراه تم الدفاع عنها ونشرها كما يظهر في قائمة المراجع. وتوخياً للدقة والأمانة العلمية، يخلو الكتاب تماماً من أي نظريات أو استنتاجات شخصية لم تخضع مسبقاً للمراجعة والنقاش من قِبل المتخصصين في هذا المجال.
 
 ---
+<div dir="rtl">
 
 ## المحتويات (Table of Contents)
 
-**1. مقدمة (Introduction) — 1**
-* **1.1** عن التزامن — 1
-* **1.2** لمحة تاريخية — 3
-* **1.3** الحاجة لنماذج رياضية — 5
+**1. مقدمة (Introduction)**
+* **1.1** عن التزامن
+* **1.2** لمحة تاريخية
+* **1.3** الحاجة لنماذج رياضية
 
-**2. عن بنى الأحداث (About Event Structures) — 7**
-* **2.1** المفاهيم الأساسية في بنى الأحداث — 7
-  * **2.1.1** مفهوم الحدث (Event) — 8
-  * **2.1.2** السببية (Causality) — 8
-  * **2.1.3** التنافر (Conflict) — 9
-  * **2.1.4** الأحداث المستقلة (Independent Events) — 10
-* **2.2** بنى الأحداث الأولية (Prime Event Structures) — 11
-  * **2.2.1** السببية كعلاقة ترتيب (Causality as a Partial Order) — 11
-  * **2.2.2** وراثة التنافر (Conflict Heredity) — 12
-  * **2.2.3** التعريف الرياضي — 12
+**2. عن بنى الأحداث (About Event Structures)**
+* **2.1** المفاهيم الأساسية في بنى الأحداث
+  * **2.1.1** مفهوم الحدث (Event)
+  * **2.1.2** السببية (Causality)
+  * **2.1.3** التنافر (Conflict)
+  * **2.1.4** الأحداث المستقلة (Independent Events)
+* **2.2** بنى الأحداث الأولية (Prime Event Structures)
+  * **2.2.1** السببية كعلاقة ترتيب (Causality as a Partial Order)
+  * **2.2.2** وراثة التنافر (Conflict Heredity)
+  * **2.2.3** التعريف الرياضي
 
-**3. مفهوم التنفيذ في بنى الأحداث (System Run in Event Structures) — 15**
-* **3.1** مفهوم التنفيذ (System Run) — 15
-* **3.2** التشكيل (Configuration) — 16
-* **3.3** عائلة التشكيلات (Family of Configurations) — 17
-* **3.4** الأثر (Trace) — 19
-* **3.5** مفهوم باقي البنية (Remainder of an Event Structure) — 20
+**3. مفهوم التنفيذ في بنى الأحداث (System Run in Event Structures)**
+* **3.1** مفهوم التنفيذ (System Run)
+* **3.2** التشكيل (Configuration)
+* **3.3** عائلة التشكيلات (Family of Configurations)
+* **3.4** الأثر (Trace)
+* **3.5** مفهوم باقي البنية (Remainder of an Event Structure)
 
-**4. البدائل السببية (Alternative Enablers) — 25**
-* **4.1** بنى الأحداث المستقرة (Stable Event Structures) — 25
-  * **4.1.1** مفهوم الاستقرار والوضوح السببي (Stability and Causal Unambiguity) — 26
-  * **4.1.2** التعريف الرياضي — 28
-  * **4.1.3** مفهوم التجذر (Rooting) — 29
-  * **4.1.4** القوة التعبيرية (Expressive Power) — 30
-* **4.2** بنى الأحداث الرزمية (Bundle Event Structures) — 31
-  * **4.2.1** التعريف الرياضي — 32
-  * **4.2.2** القوة التعبيرية — 34
-* **4.3** المجموعة المرتبة جزئياً (Partially Ordered Set (Poset)) — 35
-* **4.4** عائلة المجموعات المرتبة جزئياً (Family of Posets) — 37
+**4. البدائل السببية (Alternative Enablers)**
+* **4.1** بنى الأحداث المستقرة (Stable Event Structures)
+  * **4.1.1** مفهوم الاستقرار والوضوح السببي (Stability and Causal Unambiguity)
+  * **4.1.2** التعريف الرياضي
+  * **4.1.3** مفهوم التجذر (Rooting)
+  * **4.1.4** القوة التعبيرية (Expressive Power)
+* **4.2** بنى الأحداث الرزمية (Bundle Event Structures)
+  * **4.2.1** التعريف الرياضي
+  * **4.2.2** القوة التعبيرية
+* **4.3** المجموعة المرتبة جزئياً (Partially Ordered Set (Poset))
+* **4.4** عائلة المجموعات المرتبة جزئياً (Family of Posets)
 
-**5. التنافر اللاتناظري والتنافر القابل للحل (Asymmetric and Resolvable Conflict) — 41**
-* **5.1** بنى الأحداث الرزمية الموسعة (Extended Bundle Event Structures) — 41
-  * **5.1.1** التعريف الرياضي — 42
-  * **5.1.2** القوة التعبيرية — 47
-* **5.2** بنى الأحداث ذات التنافر القابل للحل (Event Structures for Resolvable Conflict) — 47
-  * **5.2.1** التعريف الرياضي — 48
-  * **5.2.2** نموذج انتقال التشكيلات (Configuration Transition) — 48
-  * **5.2.3** القوة التعبيرية — 50
+**5. التنافر اللاتناظري والتنافر القابل للحل (Asymmetric and Resolvable Conflict)**
+* **5.1** بنى الأحداث الرزمية الموسعة (Extended Bundle Event Structures)
+  * **5.1.1** التعريف الرياضي
+  * **5.1.2** القوة التعبيرية
+* **5.2** بنى الأحداث ذات التنافر القابل للحل (Event Structures for Resolvable Conflict)
+  * **5.2.1** التعريف الرياضي
+  * **5.2.2** نموذج انتقال التشكيلات (Configuration Transition)
+  * **5.2.3** القوة التعبيرية
 
-**6. جمود واستعصاء بنى الأحداث التدفقية (Deadlock in Flow Event Structures) — 51**
-* **6.1** بنى الأحداث التدفقية (Flow Event Structures) — 51
-  * **6.1.1** الحلقات السببية (Causal Cycles) — 52
-  * **6.1.2** الأحداث اللامتسقة (Inconsistent Events) — 53
-  * **6.1.3** إسقاط وراثة التنافر — 53
-  * **6.1.4** التعريف الرياضي لبنية تدفقية — 54
-  * **6.1.5** التشكيلات التامة واستعصاء الجمود (Complete Configurations and Deadlock) — 55
-  * **6.1.6** القدرة التعبيرية لبنى الأحداث التدفقية — 57
-* **6.2** مثال تطبيقي: نمذجة بنية الاستبعاد المتبادل (Mutex) — 58
+**6. جمود واستعصاء بنى الأحداث التدفقية (Deadlock in Flow Event Structures)**
+* **6.1** بنى الأحداث التدفقية (Flow Event Structures)
+  * **6.1.1** الحلقات السببية (Causal Cycles)
+  * **6.1.2** الأحداث اللامتسقة (Inconsistent Events)
+  * **6.1.3** إسقاط وراثة التنافر
+  * **6.1.4** التعريف الرياضي لبنية تدفقية
+  * **6.1.5** التشكيلات التامة واستعصاء الجمود (Complete Configurations and Deadlock)
+  * **6.1.6** القدرة التعبيرية لبنى الأحداث التدفقية
+* **6.2** مثال تطبيقي: نمذجة بنية الاستبعاد المتبادل (Mutex)
 
-**7. حالة خاصة من ترتيب وقوع الأحداث (A Special Case of Occurrence Order) — 63**
-* **7.1** مقدمة — 63
-* **7.2** السببية الشرطية كمثال (Conditional Causality) — 64
-* **7.3** الدلالة المنحلة لبنى الترتيب المتراصفة (Stratified Order Structures) — 66
-* **7.4** الدلالة المنحلة لنموذج انتقال التشكيلات (Configuration Transition) — 67
+**7. حالة خاصة من ترتيب وقوع الأحداث (A Special Case of Occurrence Order)**
+* **7.1** مقدمة
+* **7.2** السببية الشرطية كمثال (Conditional Causality)
+* **7.3** الدلالة المنحلة لبنى الترتيب المتراصفة (Stratified Order Structures)
+* **7.4** الدلالة المنحلة لنموذج انتقال التشكيلات (Configuration Transition)
 
-**8. صقل الأفعال في بنى الأحداث (Action Refinement in Event Structures) — 69**
-* **8.1** مفهوم صقل الأفعال — 69
-  * **8.1.1** وراثة السببية — 72
-  * **8.1.2** وراثة التنافر — 72
-  * **8.1.3** عدم استخدام بنى خالية في الصقل — 73
-* **8.2** الصقل في بنى الأحداث الأولية — 74
-  * **8.2.1** الصقل باستخدام بنى خالية من التنافر — 74
-  * **8.2.2** الصقل باستخدام بنى منتهية — 74
-  * **8.2.3** التعريف الرياضي — 75
-  * **8.2.4** التكافؤ التشكلي عند الصقل — 76
-* **8.3** الصقل في نماذج التداخل (Refinement in Interleaving Models) — 79
+**8. صقل الأفعال في بنى الأحداث (Action Refinement in Event Structures)**
+* **8.1** مفهوم صقل الأفعال
+  * **8.1.1** وراثة السببية
+  * **8.1.2** وراثة التنافر
+  * **8.1.3** عدم استخدام بنى خالية في الصقل
+* **8.2** الصقل في بنى الأحداث الأولية
+  * **8.2.1** الصقل باستخدام بنى خالية من التنافر
+  * **8.2.2** الصقل باستخدام بنى منتهية
+  * **8.2.3** التعريف الرياضي
+  * **8.2.4** التكافؤ التشكلي عند الصقل
+* **8.3** الصقل في نماذج التداخل (Refinement in Interleaving Models)
 
 **الملاحق والمسارد (Appendices & Glossaries)**
-* **ملحق أ:** بنى أحداث أخرى — 81
-  * **1.1** بنى الأحداث المثبِّطة (Inhibitor Event Structures) — 81
-  * **1.2** بنى الأحداث الازدواجية (Dual Event Structures) — 82
-  * **1.3** بنى الأحداث ذات الأولويات (Prioritized Event Structures) — 82
-  * **1.4** بنى الأحداث ذات السببية الديناميكية (Dynamic Causality Event Structures) — 83
-  * **1.5** بنى الأحداث المؤقَّتة (Timed Event Structures) — 84
-  * **1.6** بنى الأحداث الاحتمالية (Probabilistic Event Structures) — 85
-* **ملحق ب:** علاقة بنى الأحداث مع شبكات بتري وجبر المعالجات — 87
-* **ج:** عن التعريب — 89
-  * **3.1** تعريب مصطلح Concurrency — 89
-  * **3.2** تعريب مصطلح Deadlock — 90
-  * **3.3** تعريب مصطلح Interleaving — 91
-  * **3.4** تعريب مصطلح Actor — 91
-  * **3.5** تعريب مصطلح Implementation — 91
-  * **3.6** تعريب مصطلح Process — 92
-* **د:** قائمة المصطلحات المعربة — 93
-* **المصادر** — 97
+* **ملحق أ:** بنى أحداث أخرى
+  * **1.1** بنى الأحداث المثبِّطة (Inhibitor Event Structures)
+  * **1.2** بنى الأحداث الازدواجية (Dual Event Structures)
+  * **1.3** بنى الأحداث ذات الأولويات (Prioritized Event Structures)
+  * **1.4** بنى الأحداث ذات السببية الديناميكية (Dynamic Causality Event Structures)
+  * **1.5** بنى الأحداث المؤقَّتة (Timed Event Structures)
+  * **1.6** بنى الأحداث الاحتمالية (Probabilistic Event Structures)
+* **ملحق ب:** علاقة بنى الأحداث مع شبكات بتري وجبر المعالجات
+* **ج:** عن التعريب
+  * **3.1** تعريب مصطلح Concurrency
+  * **3.2** تعريب مصطلح Deadlock
+  * **3.3** تعريب مصطلح Interleaving
+  * **3.4** تعريب مصطلح Actor
+  * **3.5** تعريب مصطلح Implementation
+  * **3.6** تعريب مصطلح Process
+* **د:** قائمة المصطلحات المعربة
+* **المصادر**
 
 </div>
